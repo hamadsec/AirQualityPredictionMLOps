@@ -1,5 +1,5 @@
 # LLM libraries
-gradio==3.40.1
+gradio==6.16.0
 getpass4==0.0.14.1
 
 transformers==4.38.2
